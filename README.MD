@@ -660,7 +660,10 @@ This project is open source and available under the [MIT License](LICENSE).
 ---
 
 ## 👨‍💻 Author
-
+<DIV>
+<H1>VIKASH SINGH</H1><BR>
+<H1>IMS ENGINNERING COLLEGE</H1>
+<DIV>
 
 
 ---
